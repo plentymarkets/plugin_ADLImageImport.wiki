@@ -2,4 +2,4 @@
 
 * [Description](https://github.com/plentymarkets/plugin_ADLImageImport/wiki/Description)
 * [Configuration](https://github.com/plentymarkets/plugin_ADLImageImport/wiki/Configuration)
-* Image Import
+* [Image Import](https://github.com/plentymarkets/plugin_ADLImageImport/wiki/Image-Import)
