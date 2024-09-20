@@ -12,3 +12,4 @@ The process of importing images is based on a cron, which runs daily. All the fi
 * the file name does not follow the naming convention
 * there are no variations with the specified external ID
 * the image could not be attached to all variation that have the specified external ID
+* wrong FTP credentials set in the plugin configuration
